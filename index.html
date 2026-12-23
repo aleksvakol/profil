@@ -5,598 +5,492 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Aleksandr Vakoliuk</title>
-<meta name="description" content="Technischer Product Owner für Datenintegration und Automatisierung im B2B-Handel.">
+<title>Aleksandr Vakoliuk: Webentwicklung, E-Commerce und digitale Prozesse</title>
+<meta name="description" content="Ich entwickle Websites, Produktkataloge und digitale Werkzeuge für Unternehmen. Projekte, Designkonzepte und interaktive Beispiele.">
+<meta name="theme-color" content="#d3e4ee">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://aleksvakol.github.io/profil/">
+<meta property="og:title" content="Aleksandr Vakoliuk">
+<meta property="og:description" content="Webentwicklung, E-Commerce und digitale Prozesse. Projekte, Designkonzepte und interaktive Beispiele.">
+<meta property="og:image" content="https://aleksvakol.github.io/profil/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aleksandr Vakoliuk, Webentwicklung, E-Commerce und digitale Prozesse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
-<style>
-html{-webkit-text-size-adjust:100%}
-body{margin:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-/* Layout: a parts datasheet. Narrow reading column, spec rows with mono labels, one amber label colour for what matters. */
-:root {
-  --paper: #f2f3ee;
-  --sheet: #fbfbf8;
-  --ink: #17201c;
-  --muted: #56615b;
-  --rule: #d5d9d0;
-  --field: #2d5a4c;
-  --label: #e3a50f;
-  --label-ink: #1b1606;
-  --label-soft: #f6e7b8;
-  --ok: #2f7a4f;
-  --ok-soft: #dcefe2;
-  --proto: #6a5a9c;
-  --proto-soft: #e7e3f4;
-
-  --f-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
-  --f-body: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
-
-  --step--1: 0.8125rem;
-  --step-0: 1.0625rem;
-  --step-1: 1.25rem;
-  --step-2: 1.625rem;
-  --step-3: 2.25rem;
-  --step-4: clamp(2.5rem, 7vw, 4.25rem);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #101512; --sheet: #161d19; --ink: #e5eae3;
-    --muted: #9eaaa3; --rule: #2a332e; --field: #86c4ab; --label: #f0b92b;
-    --label-ink: #1b1606; --label-soft: #3a3016; --ok: #7fd09f; --ok-soft: #1d3326;
-    --proto: #b9a9ef; --proto-soft: #2a2540; color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --paper: #101512; --sheet: #161d19; --ink: #e5eae3;
-  --muted: #9eaaa3; --rule: #2a332e; --field: #86c4ab; --label: #f0b92b;
-  --label-ink: #1b1606; --label-soft: #3a3016; --ok: #7fd09f; --ok-soft: #1d3326;
-  --proto: #b9a9ef; --proto-soft: #2a2540; color-scheme: dark;
-}
-
-* { box-sizing: border-box; }
-body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--f-body);
-  font-size: var(--step-0);
-  line-height: 1.6;
-  padding-inline: 16px;
-  padding-block: 0 64px;
-}
-.wrap { max-width: 1040px; margin-inline: auto; }
-a { color: var(--field); text-underline-offset: 3px; }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--label); outline-offset: 2px; }
-h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; line-height: 1.1; margin: 0; }
-h2 { font-size: var(--step-3); font-weight: 800; font-stretch: 125%; letter-spacing: -0.01em; }
-h3 { font-size: var(--step-1); font-weight: 700; font-stretch: 112%; }
-p { margin: 0; }
-.mono { font-family: var(--f-mono); }
-.eyebrow {
-  font-family: var(--f-mono); font-size: var(--step--1); text-transform: uppercase;
-  letter-spacing: 0.08em; color: var(--muted);
-}
-
-/* ---------- Hero ---------- */
-.hero {
-  display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 40px; align-items: end;
-  padding-block: 56px 40px; border-bottom: 2px solid var(--ink);
-}
-.hero h1 { font-size: var(--step-4); font-weight: 800; font-stretch: 125%; letter-spacing: -0.02em; margin-block: 14px 18px; }
-.role {
-  display: inline-block; background: var(--label); color: var(--label-ink);
-  font-family: var(--f-mono); font-size: var(--step--1); font-weight: 500;
-  padding: 4px 10px; letter-spacing: 0.04em; text-transform: uppercase;
-}
-.lead { font-size: var(--step-1); max-width: 34em; line-height: 1.5; }
-.facts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 22px; color: var(--muted); font-size: 0.95rem; }
-.facts span::before { content: "▪ "; color: var(--label); }
-.portrait { position: relative; max-width: 100%; }
-.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; filter: grayscale(0.15) contrast(1.02); }
-.portrait figcaption {
-  position: absolute; left: 0; bottom: 0; background: var(--sheet); color: var(--ink);
-  font-family: var(--f-mono); font-size: 0.72rem; padding: 4px 8px; letter-spacing: 0.04em;
-}
-.contact { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-.btn {
-  display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--ink);
-  background: transparent; color: var(--ink); font: 600 0.95rem var(--f-body);
-  padding: 9px 14px; text-decoration: none; cursor: pointer;
-}
-.btn.primary { background: var(--ink); color: var(--paper); }
-.btn:hover { background: var(--label); color: var(--label-ink); border-color: var(--label); }
-.btn .mono { font-size: 0.85rem; font-weight: 400; }
-.copied { font-family: var(--f-mono); font-size: var(--step--1); color: var(--ok); align-self: center; min-height: 1em; }
-
-/* ---------- Spec strip ---------- */
-.spec { padding-block: 56px 10px; }
-.spec-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 14px; }
-.spec-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
-.spec-cell { padding: 16px 14px 18px 0; border-bottom: 1px solid var(--rule); }
-.spec-cell + .spec-cell { padding-left: 14px; border-left: 1px solid var(--rule); }
-.num { font-family: var(--f-display); font-weight: 800; font-stretch: 112%; font-size: var(--step-2); font-variant-numeric: tabular-nums; line-height: 1.1; }
-.num small { font-size: 0.6em; font-weight: 700; }
-.spec-cell p { font-size: 0.9rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
-
-section.block { padding-block: 64px 0; }
-.block-head { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; margin-bottom: 30px; }
-.block-head p { color: var(--muted); max-width: 40em; margin-top: 10px; }
-
-/* ---------- Demo ---------- */
-.demo { background: var(--sheet); border: 1px solid var(--rule); padding: 26px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
-.demo label { display: block; font-family: var(--f-mono); font-size: var(--step--1); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px; }
-.demo input {
-  width: 100%; font: 500 1.35rem var(--f-mono); padding: 12px 14px; color: var(--ink);
-  background: var(--paper); border: 1.5px solid var(--ink); border-radius: 0;
-}
-.samples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.chip {
-  font: 0.85rem var(--f-mono); background: transparent; color: var(--ink); border: 1px dashed var(--muted);
-  padding: 4px 9px; cursor: pointer;
-}
-.chip:hover { border-style: solid; border-color: var(--ink); }
-.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.steps li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 12px; align-items: baseline; padding-bottom: 8px; border-bottom: 1px dotted var(--rule); }
-.steps .k { font-size: 0.85rem; color: var(--muted); }
-.steps .v { font-family: var(--f-mono); font-size: 1rem; overflow-wrap: anywhere; }
-.steps li.final .v { background: var(--label); color: var(--label-ink); padding: 1px 6px; justify-self: start; }
-.demo-note { grid-column: 1 / -1; font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 14px; }
-
-/* ---------- Projects ---------- */
-.projects { display: grid; gap: 0; border-top: 2px solid var(--ink); }
-.project { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; padding-block: 32px; border-bottom: 1px solid var(--rule); }
-.project-meta { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
-.pid { font-family: var(--f-mono); font-size: var(--step--1); color: var(--muted); }
-.pill { font-family: var(--f-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 3px 8px; }
-.pill.live { background: var(--ok-soft); color: var(--ok); }
-.pill.done { background: var(--label-soft); color: var(--ink); }
-.pill.proto { background: var(--proto-soft); color: var(--proto); }
-.project-body { min-width: 0; display: grid; gap: 14px; max-width: 46rem; }
-.project-body h3 { font-size: var(--step-2); }
-.pbr { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 4px 16px; }
-.pbr dt { font-family: var(--f-mono); font-size: var(--step--1); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding-top: 3px; }
-.pbr dd { margin: 0; }
-.stack { display: flex; flex-wrap: wrap; gap: 6px; }
-.stack span { font-family: var(--f-mono); font-size: 0.78rem; border: 1px solid var(--rule); padding: 2px 7px; color: var(--muted); }
-.flow { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; }
-.flow li { font-family: var(--f-mono); font-size: 0.8rem; background: var(--sheet); border: 1px solid var(--rule); padding: 6px 9px; position: relative; }
-.flow li:not(:last-child)::after { content: "→"; position: absolute; right: -12px; top: 50%; transform: translateY(-50%); color: var(--label); font-weight: 700; z-index: 1; }
-.flow li { margin-right: 8px; }
-.flow li.guard { border-color: var(--label); }
-.callout { border-left: 4px solid var(--label); background: var(--sheet); padding: 14px 16px; }
-.callout .pair { display: flex; flex-wrap: wrap; gap: 6px 20px; font-family: var(--f-display); font-stretch: 112%; font-weight: 700; font-size: var(--step-1); margin-bottom: 6px; }
-.callout .bad { text-decoration: line-through; text-decoration-thickness: 2px; color: var(--muted); }
-
-/* ---------- Principles ---------- */
-.principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--ink); }
-.principle { padding: 22px 20px 26px 0; border-bottom: 1px solid var(--rule); display: grid; gap: 8px; align-content: start; }
-.principle:not(:nth-child(3n+1)) { padding-left: 20px; border-left: 1px solid var(--rule); }
-.principle p { font-size: 0.97rem; }
-.principle .stack { margin-top: 4px; }
-.principle .proof { font-size: 0.88rem; color: var(--muted); }
-
-/* ---------- Tools ---------- */
-.tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
-.tool-row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px; padding-block: 11px; border-bottom: 1px solid var(--rule); }
-.tool-row dt { font-family: var(--f-mono); font-size: var(--step--1); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding-top: 3px; }
-.tool-row dd { margin: 0; }
-
-/* ---------- Timeline ---------- */
-.timeline { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
-.timeline li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; padding-block: 18px; border-bottom: 1px solid var(--rule); }
-.timeline .when { font-family: var(--f-mono); font-size: 0.92rem; font-variant-numeric: tabular-nums; }
-.timeline .what { max-width: 44rem; }
-.timeline .what strong { display: block; font-family: var(--f-display); font-stretch: 112%; font-weight: 700; font-size: 1.1rem; }
-.timeline .what span { color: var(--muted); font-size: 0.97rem; }
-
-/* ---------- Start ---------- */
-.start { background: var(--ink); color: var(--paper); padding: 40px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; }
-.start h2 { color: var(--paper); }
-.start p { margin-top: 14px; max-width: 36em; }
-.start .eyebrow { color: var(--label); }
-.start ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.start li { border-bottom: 1px solid color-mix(in srgb, var(--paper) 22%, transparent); padding-bottom: 10px; }
-.start li b { display: block; font-family: var(--f-mono); font-weight: 500; font-size: var(--step--1); text-transform: uppercase; letter-spacing: 0.06em; color: var(--label); }
-.start .btn { border-color: var(--paper); color: var(--paper); }
-.start .btn.primary { background: var(--label); border-color: var(--label); color: var(--label-ink); }
-.start .btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
-footer { margin-top: 28px; font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
-
-/* ---------- Responsive ---------- */
-@media (max-width: 900px) {
-  .spec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .spec-cell, .spec-cell + .spec-cell { padding: 14px 12px 16px 0; border-left: 0; }
-  .spec-cell:nth-child(even) { padding-left: 12px; border-left: 1px solid var(--rule); }
-  .principles { grid-template-columns: minmax(0, 1fr); }
-  .principle, .principle:not(:nth-child(3n+1)) { padding: 18px 0 20px; border-left: 0; }
-  .tools { grid-template-columns: minmax(0, 1fr); }
-  .start { grid-template-columns: minmax(0, 1fr); padding: 28px 22px; }
-}
-@media (max-width: 760px) {
-  .hero { grid-template-columns: minmax(0, 1fr); padding-top: 32px; gap: 24px; }
-  .portrait { width: 128px; max-width: 40%; grid-row: 1; }
-  .portrait figcaption { display: none; }
-  .hero h1 { margin-block: 12px 14px; }
-  .lead { font-size: 1.125rem; }
-  .contact .btn { flex: 1 1 100%; justify-content: space-between; }
-  h2 { font-size: 1.75rem; }
-  .project-body h3 { font-size: 1.375rem; }
-  .block-head, .project, .timeline li { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-  .project-meta { flex-direction: row; flex-wrap: wrap; align-items: center; }
-  .demo { grid-template-columns: minmax(0, 1fr); padding: 18px; }
-  .steps li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
-  .pbr { grid-template-columns: minmax(0, 1fr); }
-  .pbr dd { margin-bottom: 8px; }
-  .tool-row { grid-template-columns: minmax(0, 1fr); gap: 2px; }
-  section.block { padding-top: 48px; }
-}
-@media (max-width: 440px) {
-  .spec-grid { grid-template-columns: minmax(0, 1fr); }
-  .spec-cell:nth-child(even) { padding-left: 0; border-left: 0; }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .steps li.final .v { transition: background-color .2s; }
-}
-</style>
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>nav{display:flex!important;position:static!important;flex-wrap:wrap}.menu-btn,.more{display:none!important}</style></noscript>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-  <header class="hero">
-    <div>
-      <span class="role">Technischer Product Owner · Datenintegration &amp; Automatisierung</span>
-      <h1>Aleksandr Vakoliuk</h1>
-      <p class="lead">Ich bringe Daten aus ERP, Preislisten und Lager dorthin, wo Menschen damit arbeiten: geprüft, nachvollziehbar und im Alltag stabil. Von der Anforderung über die Umsetzung bis zur Abnahme.</p>
-      <div class="facts">
-        <span>Mering, Bayern</span>
-        <span>Vollständig remote</span>
-        <span>B2B-Handel, E-Commerce, ERP</span>
-      </div>
-      <div class="contact">
-        <button class="btn primary" type="button" id="copy-mail" data-copy="aleksvakol@gmail.com">E-Mail <span class="mono">aleksvakol@gmail.com</span></button>
-        <a class="btn" href="https://www.linkedin.com/in/aleksandrvakoliuk" target="_blank" rel="noopener">LinkedIn</a>
-        <button class="btn" type="button" id="copy-phone" data-copy="+49 151 72457708">Telefon <span class="mono">+49 151 72457708</span></button>
-        <span class="copied" id="copied" aria-live="polite"></span>
-      </div>
-    </div>
-    <figure class="portrait" style="margin:0">
-      <img src="portrait.jpg" alt="Porträt von Aleksandr Vakoliuk" width="640" height="640">
-      <figcaption>A. VAKOLIUK · 2026</figcaption>
-    </figure>
-  </header>
+<header class="top">
+  <div class="w">
+    <a class="me" href="#start">Aleksandr Vakoliuk</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav id="nav" aria-label="Hauptnavigation">
+      <a href="#projekte">Projekte</a>
+      <a href="#design">Websites &amp; Design</a>
+      <a href="#daten">Daten &amp; Automatisierung</a>
+      <a href="#ecommerce">E-Commerce &amp; ERP</a>
+      <a href="#beispiele">Beispiele</a>
+      <a href="#kontakt" class="nav-cta">Kontakt</a>
+    </nav>
+  </div>
+</header>
 
+<main id="inhalt">
+<section class="hero" id="start" aria-labelledby="name">
+  <div class="w hero-grid">
+    <div class="hero-text">
+      <h1 id="name">Aleksandr Vakoliuk</h1>
+      <p class="claim">Webentwicklung, <span class="nw">E-Commerce</span> &amp;&nbsp;digitale Prozesse</p>
+      <p class="sub">Ich entwickle Websites, Produktkataloge und digitale Werkzeuge für Unternehmen. Damit Kunden Artikel finden, Daten stimmen und weniger Arbeit von Hand bleibt.</p>
+      <div class="cta">
+        <a class="btn main" href="#projekte">Projekte ansehen</a>
+        <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
+      </div>
+      <p class="where">Mering, Bayern. Ich arbeite vollständig remote und kann sofort beginnen.</p>
+    </div>
+    <div class="portrait"><img src="portrait.jpg" alt="Porträt von Aleksandr Vakoliuk" width="640" height="640"></div>
+  </div>
+  <div class="w offer">
+    <a href="#design"><b>Websites und Onlineshops</b><span>WordPress, WooCommerce oder eine schlanke eigene Lösung, vom Entwurf bis zur Betreuung.</span></a>
+    <a href="#beispiele"><b>Kataloge und Suche</b><span>Artikel, OEM-Nummern und Filter so aufbereitet, dass Kunden das richtige Teil finden.</span></a>
+    <a href="#projekte"><b>Datenplattformen</b><span>Quellen prüfen, Daten ordnen, Änderungen festhalten und als CSV oder JSON bereitstellen.</span></a>
+    <a href="#daten"><b>Automatisierte Abläufe</b><span>Importe, Preislisten, Produktfotos und Kundenanfragen mit weniger Handarbeit.</span></a>
+  </div>
+</section>
 
-  <section class="block skills-block" aria-labelledby="skills-title">
-    <div class="block-head">
-      <span class="eyebrow">Kompetenzen</span>
-      <div>
-        <h2 id="skills-title">Was ich mitbringe</h2>
-        <p>Ich verbinde Fachseite und Technik: Ich verstehe, was der Vertrieb oder das Lager braucht, und übersetze es in Aufgaben, die Entwickler umsetzen und die man prüfen kann.</p>
-      </div>
-    </div>
-    <div class="principles">
-      <div class="principle">
-        <h3>Anforderungen &amp; Lastenhefte</h3>
-        <p>Fachliche Wünsche in klare, prüfbare Aufgaben übersetzen: mit Testszenarien, Abnahmekriterien und Aufwandsschätzung vor dem Start.</p>
-      </div>
-      <div class="principle">
-        <h3>Datenintegration</h3>
-        <p>Daten zwischen ERP, Shop und internen Anwendungen bewegen, mit Prüfregeln gegen unvollständige oder fehlerhafte Importe.</p>
-        <div class="stack"><span>JTL-Wawi</span><span>WooCommerce</span><span>CSV/Excel</span><span>SFTP</span><span>REST</span></div>
-      </div>
-      <div class="principle">
-        <h3>Datenqualität &amp; Kataloge</h3>
-        <p>Artikelnummern normalisieren, Dubletten finden, Kategorien und Filter aufbauen, Ergebnisse an Stichproben messen.</p>
-      </div>
-      <div class="principle">
-        <h3>Automatisierung mit KI</h3>
-        <p>Wiederkehrende Handarbeit ersetzen: Bilderkennung, Telegram-Bots, n8n-Abläufe. Umsetzung mit KI-Coding-Werkzeugen unter meiner Führung.</p>
-        <div class="stack"><span>Python</span><span>FastAPI</span><span>Gemini API</span><span>n8n</span></div>
-      </div>
-      <div class="principle">
-        <h3>Dienstleister steuern</h3>
-        <p>Agenturen und Entwickler führen: Aufgaben stellen, Schätzungen prüfen, abnehmen, Fehler melden, Status und Termine im Blick halten.</p>
-      </div>
-      <div class="principle">
-        <h3>E-Commerce aus der Praxis</h3>
-        <p>Drei eigene Onlineshops betrieben. Ich kenne Shopstruktur, Filter, Versandlogik und die Folgen für die Suchmaschine aus eigener Erfahrung.</p>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="projekte" aria-labelledby="h-projekte">
+  <div class="w">
+    <h2 id="h-projekte">Ausgewählte Projekte</h2>
 
-  <section class="spec" aria-labelledby="spec-title">
-    <div class="spec-head">
-      <span class="eyebrow" id="spec-title">In Zahlen · ALNA GmbH, Ersatzteile für Landtechnik</span>
-      <span class="eyebrow">Gerundet</span>
-    </div>
-    <div class="spec-grid">
-      <div class="spec-cell"><div class="num">2 <small>Mio.+</small></div><p>Datensätze im internen B2B-Portal: Preise, Alternativen, Zolltarife</p></div>
-      <div class="spec-cell"><div class="num">15 <small>Min.</small></div><p>Takt der ERP-Datenübernahme, mit Prüfung vor jeder Aktualisierung</p></div>
-      <div class="spec-cell"><div class="num">9.000<small>+</small></div><p>Artikel in eine neue Shopstruktur mit rund 45 Kategorien eingeordnet</p></div>
-      <div class="spec-cell"><div class="num">97 <small>%+</small></div><p>Genauigkeit der Maschinenzuordnung nach der Überarbeitung (erster Ansatz: fast 30 % Fehler)</p></div>
-      <div class="spec-cell"><div class="num">200<small>+</small></div><p>echte Frachtrechnungen als Grundlage des Versandkostenmodells</p></div>
-    </div>
-  </section>
-
-  <section class="block" aria-labelledby="demo-title">
-    <div class="block-head">
-      <span class="eyebrow">Das Kernproblem</span>
-      <div>
-        <h2 id="demo-title">Eine Artikelnummer, viele Schreibweisen</h2>
-        <p>Kunden, Lieferanten und Preislisten schreiben dieselbe Nummer unterschiedlich: mit Leerzeichen, Punkten, Bindestrichen oder führenden Nullen. Ein Portal findet den Artikel nur, wenn alle Schreibweisen auf denselben Suchschlüssel führen. Probieren Sie es aus.</p>
+    <article class="alberta">
+      <div class="stage-ab">
+        <a class="browser" href="img/ab_d.webp" data-zoom data-alt="AlbertaBookies Data: Datensatzseite auf dem Desktop"><img src="img/ab_d-960.webp" srcset="img/ab_d-960.webp 960w, img/ab_d.webp 1920w" sizes="(max-width:900px) 92vw, 1000px" width="1920" height="1213" alt="Datensatzseite von AlbertaBookies mit Download als CSV und JSON"></a>
+        <a class="phone" href="img/ab_m.webp" data-zoom data-alt="AlbertaBookies Data: Datensatzseite auf dem Smartphone"><img src="img/ab_m-390.webp" srcset="img/ab_m-390.webp 390w, img/ab_m.webp 765w" sizes="(max-width:900px) 30vw, 250px" width="765" height="1565" alt="Dieselbe Seite auf dem Smartphone" loading=lazy decoding=async></a>
       </div>
-    </div>
-    <div class="demo">
-      <div>
-        <label for="pn">Artikelnummer eingeben</label>
-        <input id="pn" type="text" value="0007 352.650" autocomplete="off" spellcheck="false">
-        <div class="samples" aria-label="Beispiele">
-          <button class="chip" type="button">0007 352.650</button>
-          <button class="chip" type="button">re-504836</button>
-          <button class="chip" type="button">7352650</button>
-          <button class="chip" type="button">RE 504 836</button>
+      <div class="ab-text">
+        <div>
+          <h3>AlbertaBookies Data</h3>
+          <p class="kind">Öffentliche Datenplattform. Eigenes Projekt, online seit 2026.</p>
+          <p>Die kanadische Provinz Alberta veröffentlicht ein Register der zugelassenen Anbieter im regulierten Online-Glücksspiel. Zum Auswerten taugt es nur bedingt: Markennamen fehlen meist, und Änderungen lassen sich nicht nachvollziehen.</p>
+          <p>Ich habe daraus eine Datenplattform aufgebaut und pflege sie laufend. Jede Marke ist ihrem Rechtsträger zugeordnet. Zu jedem bestätigten Status gehören Quelle und Prüfdatum. Wo ein Beleg fehlt, steht das so im Datensatz.</p>
+          <p class="links"><a href="https://albertabookies.com/data" target="_blank" rel="noopener">Datensatz ansehen</a> <a href="https://albertabookies.com/registry-report" target="_blank" rel="noopener">Monatsberichte</a> <a href="https://github.com/aleksvakol/albertabookies-registry-dataset" target="_blank" rel="noopener">Archiv auf GitHub</a></p>
         </div>
-      </div>
-      <ol class="steps" aria-live="polite">
-        <li><span class="k">Eingabe</span><span class="v" id="s0"></span></li>
-        <li><span class="k">Großschreibung</span><span class="v" id="s1"></span></li>
-        <li><span class="k">Ohne Trennzeichen</span><span class="v" id="s2"></span></li>
-        <li><span class="k">Ohne führende Nullen</span><span class="v" id="s3"></span></li>
-        <li class="final"><span class="k">Suchschlüssel</span><span class="v" id="s4"></span></li>
-      </ol>
-      <p class="demo-note">Vereinfachte Darstellung. Im Portal gelten zusätzlich eigene Regeln je Hersteller, Ersatznummernketten und eine unscharfe Suche; daraus entstehen über 70.000 Suchschlüssel.</p>
-    </div>
-  </section>
-
-  <section class="block" aria-labelledby="proj-title">
-    <div class="block-head">
-      <span class="eyebrow">Projekte</span>
-      <div>
-        <h2 id="proj-title">Was ich geplant und in Betrieb gebracht habe</h2>
-        <p>Als externer technischer Product Owner bei ALNA GmbH verantworte ich IT und E-Commerce: Anforderungen, Steuerung der Umsetzung mit Entwicklern und KI-Coding-Werkzeugen, Prüfung und Abnahme. Jedes Projekt ist mit seinem tatsächlichen Stand gekennzeichnet.</p>
-      </div>
-    </div>
-
-    <div class="projects">
-
-      <article class="project">
-        <div class="project-meta"><span class="pid">PRJ-01</span><span class="pill live">Im Einsatz</span></div>
-        <div class="project-body">
-          <h3>Internes B2B-Preisportal</h3>
-          <dl class="pbr">
-            <dt>Ausgangslage</dt><dd>Für einen Preis mussten Mitarbeiter Artikelnummern, Herstellerpreislisten, Alternativen und Bestand aus mehreren Quellen von Hand zusammensuchen.</dd>
-            <dt>Mein Beitrag</dt><dd>Such- und Preislogik, Normalisierung der Artikelnummern, Rollenmodell und Excel-Ausgabe konzipiert; Umsetzung gesteuert, Ergebnisse geprüft, Inbetriebnahme begleitet.</dd>
-            <dt>Ergebnis</dt><dd>Eine Suche nach beliebiger Nummer (Hersteller, Lieferant oder intern) liefert Originalpreis, bekannte Alternativen, Lagerbestand und Bilder. Preisregeln für fünf Hersteller mit jeweils eigener Mechanik und für Kundengruppen. Vier Rollen: Einkaufspreise bleiben für den Vertrieb verborgen. Stapelverarbeitung per Excel, Oberfläche auf Deutsch und Russisch, DSGVO-Löschfristen für Suchprotokolle.</dd>
+        <div>
+          <dl class="facts">
+            <div><dt>Umfang</dt><dd>56 Marken mit je zwölf Datenfeldern (Stand 10.12.2026)</dd></div>
+            <div><dt>Export</dt><dd>CSV für Tabellen, JSON mit Metadaten für Programme</dd></div>
+            <div><dt>Änderungen</dt><dd>Datierte Stände, Änderungsprotokoll und vier Monatsberichte seit August 2026</dd></div>
+            <div><dt>Zitierbar</dt><dd>Lizenz CC BY 4.0, <a href="https://doi.org/10.5281/zenodo.22777634" target="_blank" rel="noopener">DOI bei Zenodo</a></dd></div>
           </dl>
-          <div class="stack"><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>Caddy</span><span>GitHub Actions</span></div>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-meta"><span class="pid">PRJ-02</span><span class="pill live">Im Einsatz</span></div>
-        <div class="project-body">
-          <h3>ERP-Daten zuverlässig übernehmen</h3>
-          <dl class="pbr">
-            <dt>Ausgangslage</dt><dd>Das Portal braucht aktuelle Artikel- und Bestandsdaten aus JTL-Wawi. Ein abgebrochener oder halber Export darf vorhandene Daten nicht überschreiben.</dd>
-            <dt>Mein Beitrag</dt><dd>Export- und Importablauf, Zwischenablage und Prüfregeln ausgearbeitet; Fehlerfälle getestet: fehlende Daten, falsche Datentypen, auffällig kleine Dateien.</dd>
-            <dt>Ergebnis</dt><dd>Übernahme alle 15 Minuten. Die Schutzregeln entstanden aus zwei echten Vorfällen und verhindern, dass sie sich wiederholen. In die Gegenrichtung erzeugt das Portal Importdateien, die exakt den ERP-Vorlagen entsprechen.</dd>
-          </dl>
-          <ol class="flow" aria-label="Ablauf der Datenübernahme">
-            <li>JTL-Wawi</li><li>Export</li><li>SFTP</li><li class="guard">Prüfregeln</li><li>Zwischentabellen</li><li>Portal</li>
-          </ol>
-          <div class="stack"><span>JTL-Wawi</span><span>MSSQL</span><span>SFTP</span><span>Python</span><span>PostgreSQL</span></div>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-meta"><span class="pid">PRJ-03</span><span class="pill live">Im Einsatz</span></div>
-        <div class="project-body">
-          <h3>Produktfotos ohne Handarbeit</h3>
-          <dl class="pbr">
-            <dt>Ausgangslage</dt><dd>Fotos mussten dem richtigen Artikel zugeordnet, freigestellt und für Warenwirtschaft und Shop aufbereitet werden.</dd>
-            <dt>Mein Beitrag</dt><dd>Ablauf vom Handyfoto bis zum fertigen Bildsatz konzipiert und mit KI-gestützter Entwicklung umgesetzt. Die erkannte Nummer wird vor der Verarbeitung mit dem Katalog abgeglichen, damit ein Lesefehler nicht beim falschen Artikel landet.</dd>
-            <dt>Ergebnis</dt><dd>Original, freigestelltes Bild und Version mit Wasserzeichen entstehen automatisch und werden synchronisiert. Zugriff nur für freigegebene Nutzer.</dd>
-          </dl>
-          <ol class="flow" aria-label="Ablauf der Bildverarbeitung">
-            <li>Foto mit Etikett</li><li>KI liest Nummer</li><li class="guard">Abgleich Katalog</li><li>Freistellen</li><li>Wasserzeichen</li><li>3 Versionen</li>
-          </ol>
-          <div class="stack"><span>Telegram Bot API</span><span>Python</span><span>Gemini API</span><span>Syncthing</span></div>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-meta"><span class="pid">PRJ-04</span><span class="pill done">Abgeschlossen</span></div>
-        <div class="project-body">
-          <h3>Neue Shopstruktur für über 9.000 Artikel</h3>
-          <dl class="pbr">
-            <dt>Ausgangslage</dt><dd>Der Shop war nach Maschinenmarken gegliedert: drei Kategorien für rund 6.000 Artikel. Wer ein Teil suchte, musste zuerst die Marke kennen.</dd>
-            <dt>Mein Beitrag</dt><dd>Struktur nach Teiletyp entworfen (rund 45 Haupt- und Unterkategorien), Marke als Filter; drei Filter definiert; Klassifikation organisiert und vor jedem Import maschinell geprüft; Weiterleitungsplan (301) vor dem Abschalten der alten Struktur.</dd>
-            <dt>Ergebnis</dt><dd>Vier Kategorieseiten nach Maschinentyp, die jahrelang leer waren, zeigen jetzt jeweils mehrere tausend Artikel.</dd>
-          </dl>
-          <div class="callout">
-            <div class="pair"><span class="bad">~30 % Fehler</span><span>→ über 97 % Genauigkeit</span></div>
-            <p>Der erste Ansatz für das Merkmal „passt zu Maschinentyp“ fiel in der Stichprobe durch. Ursache: Die Datenquelle unterschied nicht zwischen „wird zusammen erwähnt“ und „passt nur zu“. Nach der Neuformulierung: über 97 % Genauigkeit bei rund drei Vierteln Abdeckung des Katalogs.</p>
+          <div class="ref">
+            <p><b>Von der Forschung verlinkt.</b> Das Alberta Gambling Research Institute an der University of Calgary nennt den Datensatz in seiner Übersicht <a href="https://research.ucalgary.ca/alberta-gambling-research-institute/resources/gambling-information-sources" target="_blank" rel="noopener">Gambling Information Sources</a>, gekennzeichnet als Angebot eines Dritten. Eine Partnerschaft besteht nicht.</p>
           </div>
-          <div class="stack"><span>WooCommerce</span><span>JTL-Connector</span><span>JTL-Ameise</span><span>CSV</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <article class="alna">
+    <div class="w">
+      <div class="alna-head">
+        <div>
+          <h3>B2B-Preisportal für den Ersatzteilhandel</h3>
+          <p class="kind">ALNA GmbH, Landtechnik. Seit April 2025, Portal im Einsatz.</p>
+        </div>
+        <div class="result">
+          <p class="r-big"><span class="old">Ein halber Tag</span> <span class="new">Unter einer Minute</span></p>
+          <p>Zeitaufwand, um eine umfangreiche Kundenanfrage zu verarbeiten und vorzubereiten. Vorher war es etwa ein halber Tag.</p>
+        </div>
+      </div>
+      <div class="alna-body">
+        <figure class="portal" aria-label="Nachgestellte Portalansicht mit erfundenen Daten">
+          <div class="p-search"><span>RB 208-114</span><b>Suchen</b></div>
+          <table>
+            <thead><tr><th>Artikel</th><th>Art</th><th class="n">Bestand</th><th class="n">Preis</th></tr></thead>
+            <tbody>
+              <tr class="hit"><td><b>RB208114</b><small>Rillenkugellager</small></td><td>Original</td><td class="n">0</td><td class="n">48,20&nbsp;€</td></tr>
+              <tr><td><b>LX 6208-2R</b><small>Rillenkugellager</small></td><td>Alternative</td><td class="n">36</td><td class="n">19,90&nbsp;€</td></tr>
+              <tr><td><b>KT 208 C3</b><small>Rillenkugellager, verstärkt</small></td><td>Alternative</td><td class="n">12</td><td class="n">27,40&nbsp;€</td></tr>
+            </tbody>
+          </table>
+          <figcaption>Nachgestellte Ansicht. Nummern, Bestände und Preise sind erfunden.</figcaption>
+        </figure>
+        <div class="alna-text">
+          <p>Für ein Angebot mussten Artikelnummern, Herstellerpreise, Alternativen und Bestände aus mehreren Quellen zusammengesucht werden. Jetzt genügt eine Suche oder eine Excel-Liste. Das Portal findet Artikel in unterschiedlichen Schreibweisen und zeigt Preis, Alternativen und Bestand.</p>
+          <p>Das Portal nimmt dem Team die Suche ab. Angebot, Rechnung und Versand bleiben in der Hand der Mitarbeiter.</p>
+        </div>
+      </div>
+      <h4>Was davon ist meine Arbeit?</h4>
+      <dl class="roles">
+        <div><dt>Selbst umgesetzt</dt><dd>Preislisten und Excel-Daten aufbereiten, Artikel in JTL-Wawi zuordnen, Frachtrechnungen auswerten, Ablauf für Produktfotos</dd></div>
+        <div><dt>Konzipiert</dt><dd>Such- und Preislogik, Rollen und Rechte, Excel-Ausgabe, neue Kategorien für den Onlineshop</dd></div>
+        <div><dt>Anforderungen</dt><dd>Lastenhefte für Portal, Shop und Versandkosten, jeweils mit Testfällen</dd></div>
+        <div><dt>Koordiniert</dt><dd>Entwicklung und externe Dienstleister, Aufwand, Termine und offene Punkte</dd></div>
+        <div><dt>Geprüft</dt><dd>Datenimporte, Suchergebnisse und Preise, Abnahme vor der Freigabe</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<section class="sec design" id="design" aria-labelledby="h-design">
+  <div class="w">
+    <div class="intro">
+      <h2 id="h-design">Websites &amp; Design</h2>
+      <p>Sechs Konzepte für Unternehmen aus unterschiedlichen Branchen, jeweils für Desktop und Smartphone ausgearbeitet. Sie sind eigenständig entstanden, nicht im Kundenauftrag. Firmen, Namen und Preise darin sind erfunden.</p>
+    </div>
+    <div class="concepts">
+      <article class="concept c-weissraum">
+        <a class="stage" href="img/weissraum_d.webp" data-dialog="dlg-weissraum" aria-label="weissraum ansehen">
+          <span class="desk"><img src="img/weissraum_d-960.webp" srcset="img/weissraum_d-960.webp 960w, img/weissraum_d.webp 1920w" sizes="(max-width:760px) 88vw, 46vw" width="1920" height="1200" alt="weissraum: Startseite auf dem Desktop" loading=lazy decoding=async></span>
+          <span class="mob"><img src="img/weissraum_m-390.webp" srcset="img/weissraum_m-390.webp 390w, img/weissraum_m.webp 780w" sizes="(max-width:760px) 24vw, 160px" width="780" height="1688" alt="weissraum: Startseite auf dem Smartphone" loading=lazy decoding=async></span>
+        </a>
+        <div class="cap">
+          <h3>weissraum</h3>
+          <p class="branch">Gebäudereinigung</p>
+          <p>Angebotsanfrage mit Richtwert, zuerst für das Smartphone gestaltet.</p>
+          <p class="status">Eigenständiges Designkonzept</p>
+          <button class="more" type="button" data-dialog="dlg-weissraum">Konzept ansehen<span class="vh">: weissraum</span></button>
         </div>
       </article>
-
-      <article class="project">
-        <div class="project-meta"><span class="pid">PRJ-05</span><span class="pill done">Konzept übergeben</span></div>
-        <div class="project-body">
-          <h3>Versandkosten aus echten Rechnungen</h3>
-          <dl class="pbr">
-            <dt>Ausgangslage</dt><dd>Die Versandkosten im Shop beruhten auf Schätzungen.</dd>
-            <dt>Mein Beitrag</dt><dd>Über 200 Rechnungen des Spediteurs aus einem halben Jahr und die Auftragsdaten aus dem ERP ausgewertet. Daraus ein Lastenheft für die Agentur: Tariftabellen nach Gewicht (Inland) und je Kilogramm für sieben Auslandsziele, vier Versandarten mit Regeln nach Gewicht und Maß, Grenze für kostenlosen Versand, Aufteilung schwerer Aufträge.</dd>
-            <dt>Ergebnis</dt><dd>Für Ziele ohne Tarifdaten (rund ein Drittel der bisherigen Aufträge) wird die Bestellung nicht blockiert, sondern manuell berechnet. Tarife liegen mit Gültigkeitsdatum in der Datenbank, die vierteljährliche Pflege braucht kein neues Release.</dd>
-          </dl>
+      <article class="concept c-glut">
+        <a class="stage" href="img/glut_d.webp" data-dialog="dlg-glut" aria-label="Atelier Glut ansehen">
+          <span class="desk"><img src="img/glut_d-960.webp" srcset="img/glut_d-960.webp 960w, img/glut_d.webp 1920w" sizes="(max-width:760px) 88vw, 46vw" width="1920" height="1200" alt="Atelier Glut: Startseite auf dem Desktop" loading=lazy decoding=async></span>
+          <span class="mob"><img src="img/glut_m-390.webp" srcset="img/glut_m-390.webp 390w, img/glut_m.webp 780w" sizes="(max-width:760px) 24vw, 160px" width="780" height="1688" alt="Atelier Glut: Startseite auf dem Smartphone" loading=lazy decoding=async></span>
+        </a>
+        <div class="cap">
+          <h3>Atelier Glut</h3>
+          <p class="branch">Onlineshop für Keramik</p>
+          <p>Ein ruhiger Shop, in dem Bild und Material den Vorrang haben.</p>
+          <p class="status">Eigenständiges Designkonzept</p>
+          <button class="more" type="button" data-dialog="dlg-glut">Konzept ansehen<span class="vh">: Atelier Glut</span></button>
         </div>
       </article>
-
-      <article class="project">
-        <div class="project-meta"><span class="pid">PRJ-06</span><span class="pill proto">Eigener Prototyp</span></div>
-        <div class="project-body">
-          <h3>Von der PDF-Anfrage zum Excel-Angebot</h3>
-          <dl class="pbr">
-            <dt>Ausgangslage</dt><dd>Eine Angebotsanfrage kommt als PDF mit Artikelnummern, Mengen und Einheiten.</dd>
-            <dt>Mein Beitrag</dt><dd>Ablauf und Prüfregeln festgelegt, Umsetzung mit KI-Coding-Werkzeugen begleitet, mit synthetischen Beispielen getestet.</dd>
-            <dt>Ergebnis</dt><dd>Lauffähiger Prototyp (09/2026): Positionen werden mit einer Preisliste abgeglichen; unbekannte Artikel, Duplikate und abweichende Einheiten werden zur manuellen Prüfung markiert. Kein Kundenauftrag; Angebote werden nicht automatisch versendet.</dd>
-          </dl>
-          <ol class="flow" aria-label="Ablauf des Prototyps">
-            <li>PDF auslesen</li><li>Positionen abgleichen</li><li class="guard">Ausnahmen markieren</li><li>Excel-Entwurf</li>
-          </ol>
-          <div class="stack"><span>n8n</span><span>Python</span><span>PDF</span><span>Excel</span></div>
+      <article class="concept c-lektorat">
+        <a class="stage" href="img/lektorat_d.webp" data-dialog="dlg-lektorat" aria-label="Textkontor Linde ansehen">
+          <span class="desk"><img src="img/lektorat_d-960.webp" srcset="img/lektorat_d-960.webp 960w, img/lektorat_d.webp 1920w" sizes="(max-width:760px) 88vw, 46vw" width="1920" height="1200" alt="Textkontor Linde: Startseite auf dem Desktop" loading=lazy decoding=async></span>
+          <span class="mob"><img src="img/lektorat_m-390.webp" srcset="img/lektorat_m-390.webp 390w, img/lektorat_m.webp 780w" sizes="(max-width:760px) 24vw, 160px" width="780" height="1688" alt="Textkontor Linde: Startseite auf dem Smartphone" loading=lazy decoding=async></span>
+        </a>
+        <div class="cap">
+          <h3>Textkontor Linde</h3>
+          <p class="branch">Lektorat und Übersetzung</p>
+          <p>Aus 15 Angaben per E-Mail wird eine Anfrage in vier Schritten.</p>
+          <p class="status">Eigenständiges Designkonzept</p>
+          <button class="more" type="button" data-dialog="dlg-lektorat">Konzept ansehen<span class="vh">: Textkontor Linde</span></button>
         </div>
       </article>
+      <article class="concept c-furche">
+        <a class="stage" href="img/furche_d.webp" data-dialog="dlg-furche" aria-label="Furche ansehen">
+          <span class="desk"><img src="img/furche_d-960.webp" srcset="img/furche_d-960.webp 960w, img/furche_d.webp 1920w" sizes="(max-width:760px) 88vw, 46vw" width="1920" height="1200" alt="Furche: Startseite auf dem Desktop" loading=lazy decoding=async></span>
+          <span class="mob"><img src="img/furche_m-390.webp" srcset="img/furche_m-390.webp 390w, img/furche_m.webp 780w" sizes="(max-width:760px) 24vw, 160px" width="780" height="1688" alt="Furche: Startseite auf dem Smartphone" loading=lazy decoding=async></span>
+        </a>
+        <div class="cap">
+          <h3>Furche</h3>
+          <p class="branch">Ersatzteile für Landtechnik</p>
+          <p>B2B-Shop, in dem die Teilenummer der schnellste Weg ist.</p>
+          <p class="status">Eigenständiges Designkonzept</p>
+          <button class="more" type="button" data-dialog="dlg-furche">Konzept ansehen<span class="vh">: Furche</span></button>
+        </div>
+      </article>
+      <article class="concept c-nordweg">
+        <a class="stage" href="img/nordweg_d.webp" data-dialog="dlg-nordweg" aria-label="Nordweg ansehen">
+          <span class="desk"><img src="img/nordweg_d-960.webp" srcset="img/nordweg_d-960.webp 960w, img/nordweg_d.webp 1920w" sizes="(max-width:760px) 88vw, 46vw" width="1920" height="1200" alt="Nordweg: Startseite auf dem Desktop" loading=lazy decoding=async></span>
+          <span class="mob"><img src="img/nordweg_m-390.webp" srcset="img/nordweg_m-390.webp 390w, img/nordweg_m.webp 780w" sizes="(max-width:760px) 24vw, 160px" width="780" height="1688" alt="Nordweg: Startseite auf dem Smartphone" loading=lazy decoding=async></span>
+        </a>
+        <div class="cap">
+          <h3>Nordweg</h3>
+          <p class="branch">Webagentur</p>
+          <p>Projektanfrage in drei Schritten, mit verständlichen Fehlermeldungen.</p>
+          <p class="status">Eigenständiges Designkonzept</p>
+          <button class="more" type="button" data-dialog="dlg-nordweg">Konzept ansehen<span class="vh">: Nordweg</span></button>
+        </div>
+      </article>
+      <article class="concept c-wohnkompass">
+        <a class="stage" href="img/wohnkompass_d.webp" data-dialog="dlg-wohnkompass" aria-label="Wohnkompass ansehen">
+          <span class="desk"><img src="img/wohnkompass_d-960.webp" srcset="img/wohnkompass_d-960.webp 960w, img/wohnkompass_d.webp 1920w" sizes="(max-width:760px) 88vw, 46vw" width="1920" height="1200" alt="Wohnkompass: Startseite auf dem Desktop" loading=lazy decoding=async></span>
+          <span class="mob"><img src="img/wohnkompass_m-390.webp" srcset="img/wohnkompass_m-390.webp 390w, img/wohnkompass_m.webp 780w" sizes="(max-width:760px) 24vw, 160px" width="780" height="1688" alt="Wohnkompass: Startseite auf dem Smartphone" loading=lazy decoding=async></span>
+        </a>
+        <div class="cap">
+          <h3>Wohnkompass</h3>
+          <p class="branch">Immobilien und Finanzen</p>
+          <p>Vom Thema über den Ratgeber direkt zum passenden Rechner.</p>
+          <p class="status">Eigenständiges Designkonzept</p>
+          <button class="more" type="button" data-dialog="dlg-wohnkompass">Konzept ansehen<span class="vh">: Wohnkompass</span></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
+<section class="sec" id="daten" aria-labelledby="h-daten">
+  <div class="w">
+    <div class="intro">
+      <h2 id="h-daten">Daten &amp; Automatisierung</h2>
+      <p>Wiederkehrende Arbeit lässt sich gut automatisieren, solange unklare Fälle bei einem Menschen landen. Nach diesem Grundsatz baue ich Abläufe auf.</p>
     </div>
-  </section>
 
-  <section class="block" aria-labelledby="how-title">
-    <div class="block-head">
-      <span class="eyebrow">Arbeitsweise</span>
-      <div>
-        <h2 id="how-title">Wie ich arbeite</h2>
-        <p>Jeder Punkt hier hat einen konkreten Anlass aus den Projekten oben.</p>
+    <article class="auto">
+      <div class="auto-text">
+        <h3>Vom Produktfoto zum eBay-Angebot</h3>
+        <p class="kind">Eigenes Werkzeug für meinen Onlinehandel, im Einsatz.</p>
+        <p>Gebrauchte Ersatzteile haben selten eine fertige Beschreibung. Ich schicke Fotos an einen Telegram-Bot, der daraus einen Angebotsentwurf erstellt. Pro Artikel dauert das etwa zwei Minuten.</p>
+        <p>Der Preisvorschlag nennt immer seine Herkunft: Marktpreis oder Schätzung. Vor Änderungen am Ablauf läuft ein Test mit echten Artikeln, damit nichts unbemerkt schlechter wird.</p>
       </div>
-    </div>
-    <div class="principles">
-      <div class="principle">
-        <h3>Erst die Stichprobe, dann die Masse</h3>
-        <p>Jede Massenänderung wird zuerst maschinell an einer Testmenge geprüft, dann ausgeführt, dann dokumentiert.</p>
-        <p class="proof">Die Maschinenzuordnung habe ich komplett neu aufgesetzt, als die Stichprobe fast 30 % Fehler zeigte.</p>
-      </div>
-      <div class="principle">
-        <h3>Schutz vor stillen Fehlern</h3>
-        <p>Ein Ablauf muss auch dann richtig reagieren, wenn die Eingangsdaten unvollständig sind.</p>
-        <p class="proof">Halbe Exporte überschreiben keine Bestände; auffällig kleine Dateien werden abgelehnt.</p>
-      </div>
-      <div class="principle">
-        <h3>Anforderungen, die man prüfen kann</h3>
-        <p>Zu jedem Block eines Lastenhefts gehört ein Testszenario, und die Aufwandsschätzung kommt vor dem Start.</p>
-        <p class="proof">Lastenheft für die Shop-Agentur in sieben Bereichen, bekannte Grenzen der Plattform vorab benannt.</p>
-      </div>
-      <div class="principle">
-        <h3>KI-gestützte Entwicklung, offen benannt</h3>
-        <p>Ein großer Teil des Codes entsteht mit KI-Coding-Werkzeugen unter meiner Führung. Architektur, Prüfregeln, Abnahme und Verantwortung für das Ergebnis liegen bei mir.</p>
-        <p class="proof">So entstehen Lösungen schnell, und ich kann jede Entscheidung erklären.</p>
-      </div>
-      <div class="principle">
-        <h3>Entscheidungen schriftlich</h3>
-        <p>Ein Statusdokument und ein Register der Architekturentscheidungen, damit nichts im Kreis diskutiert wird.</p>
-        <p class="proof">Ich stimme mich am liebsten schriftlich ab; so bleibt alles nachvollziehbar.</p>
-      </div>
-      <div class="principle">
-        <h3>Folgen mitdenken</h3>
-        <p>Bevor etwas abgeschaltet wird, frage ich, was danach fehlt.</p>
-        <p class="proof">Die alte Shopstruktur ging erst mit einem Weiterleitungsplan vom Netz, damit Suchmaschinen-Positionen erhalten bleiben.</p>
-      </div>
-    </div>
-  </section>
+      <ol class="chain">
+        <li><b>Foto senden</b><span>Mehrere Bilder pro Artikel, doppelte werden aussortiert</span></li>
+        <li><b>Freistellen</b><span>Hintergrund wird entfernt</span></li>
+        <li><b>Teilenummer lesen</b><span>Bilderkennung liest die Aufdrucke</span></li>
+        <li><b>Nummer abgleichen</b><span>Die eBay-Schnittstelle bestätigt, ob es die Nummer gibt</span></li>
+        <li><b>Entwurf und Preis</b><span>Titel, Merkmale und Preis aus vergleichbaren Angeboten</span></li>
+        <li class="hand"><b>Freigabe durch mich</b><span>Erst danach geht das Angebot online</span></li>
+      </ol>
+    </article>
 
-  <section class="block" aria-labelledby="tools-title">
-    <div class="block-head">
-      <span class="eyebrow">Werkzeuge &amp; Branche</span>
-      <div><h2 id="tools-title">Womit ich arbeite</h2></div>
+    <article class="rfq">
+      <div class="rfq-text">
+        <h3>Von der PDF-Anfrage zur Excel-Liste</h3>
+        <p class="kind">Eigenständiger Prototyp mit n8n und Python, getestet mit erfundenen Beispielen.</p>
+        <p>Ein Kunde schickt eine PDF mit 80 Positionen. Einfach sind die Zeilen, die passen. Aufwendig sind die anderen: unbekannte Nummern, doppelte Zeilen, Meter statt Stück.</p>
+        <p>Der Prototyp ordnet zu, was eindeutig ist, und markiert den Rest zur Prüfung. Er verschickt nichts selbst.</p>
+        <p><a class="btn" href="#anfrage">Ablauf selbst ausprobieren</a></p>
+      </div>
+      <div class="rfq-fig">
+        <ol class="steps5"><li>PDF-Anfrage</li><li>Daten&shy;extraktion</li><li>Artikel&shy;abgleich</li><li class="hand">Prüfung</li><li>Excel-Ausgabe</li></ol>
+        <table class="mini" aria-label="Beispiel für geprüfte Positionen">
+          <thead><tr><th>Zeile in der PDF</th><th>Ergebnis</th></tr></thead>
+          <tbody>
+            <tr><td><code>10 Stk 0004 711.230</code></td><td><i class="s ok">Zugeordnet</i> Ölfilter OF 230</td></tr>
+            <tr><td><code>2 St BX 55</code></td><td><i class="s warn">Mehrdeutig</i> Zwei Keilriemen kommen infrage</td></tr>
+            <tr><td><code>3 m DX 900 100</code></td><td><i class="s warn">Einheit prüfen</i> Artikel wird als Satz verkauft</td></tr>
+            <tr><td><code>4 Stk QZ-77 001</code></td><td><i class="s bad">Unbekannt</i> Nicht im Katalog</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <div class="more-auto">
+      <div><h3>Produktfotos für Warenwirtschaft und Shop</h3><p>Ein Handyfoto mit Etikett genügt. Die erkannte Nummer wird mit dem Katalog verglichen, bevor das Bild freigestellt und mit Wasserzeichen gespeichert wird. So landet ein Lesefehler nicht beim falschen Artikel.</p></div>
+      <div><h3>ERP-Daten sicher übernehmen</h3><p>Artikel- und Bestandsdaten aus JTL-Wawi werden vor jeder Übernahme geprüft. Unvollständige oder auffällig kleine Exporte überschreiben keine vorhandenen Daten.</p></div>
+      <div><h3>Kataloge aktuell halten</h3><p>Der Katalog von Electroharvest gleicht seine Angebote automatisch mit eBay ab. Beendete Angebote verschwinden, neue kommen in die passende Kategorie.</p></div>
     </div>
-    <dl class="tools">
-      <div class="tool-row"><dt>Schwerpunkte</dt><dd>Anforderungen, Prozessbeschreibung, Datenprüfung, Abnahmetests, Dokumentation</dd></div>
-      <div class="tool-row"><dt>ERP &amp; Shop</dt><dd>JTL-Wawi, JTL-Ameise, JTL-WMS, JTL-Connector, WooCommerce</dd></div>
-      <div class="tool-row"><dt>Daten</dt><dd>CSV/Excel in großen Mengen, Normalisierung von Artikelnummern, Dublettenbereinigung, Klassifikation</dd></div>
-      <div class="tool-row"><dt>Technik</dt><dd>Python, FastAPI, SQL, PostgreSQL, MSSQL (lesend), REST-APIs, SFTP</dd></div>
-      <div class="tool-row"><dt>Betrieb</dt><dd>Docker, Linux, Caddy, GitHub Actions mit Health-Check nach dem Deploy</dd></div>
-      <div class="tool-row"><dt>KI &amp; Automation</dt><dd>Gemini API (Bilderkennung), KI-Coding-Werkzeuge, n8n, Telegram Bot API</dd></div>
-      <div class="tool-row"><dt>Analyse</dt><dd>Google Search Console, GA4, Merchant Center, Google Ads (Aufgaben stellen, Daten auswerten)</dd></div>
-      <div class="tool-row"><dt>Branche</dt><dd>Ersatzteile für Landtechnik: CLAAS, John Deere, Case IH / New Holland, KRONE, AMAZONE; Ersatznummernketten, Rabatt- und Kundengruppen</dd></div>
+  </div>
+</section>
+
+<section class="sec shop" id="ecommerce" aria-labelledby="h-shop">
+  <div class="w">
+    <div class="intro">
+      <h2 id="h-shop">E-Commerce &amp; ERP</h2>
+      <p>Ich kenne den Handel von beiden Seiten: als Betreiber eigener Shops und aus dem Tagesgeschäft eines B2B-Händlers mit JTL-Wawi.</p>
+    </div>
+    <article class="eh">
+      <div class="eh-img">
+        <a class="browser" href="img/eh_d.webp" data-zoom data-alt="Electroharvest: Kategorieseite mit Filtern"><img src="img/eh_d-960.webp" srcset="img/eh_d-960.webp 960w, img/eh_d.webp 1920w" sizes="(max-width:900px) 92vw, 760px" width="1920" height="1213" alt="Kategorieseite von Electroharvest mit Marken- und Preisfilter" loading=lazy decoding=async></a>
+        <a class="phone" href="img/eh_m.webp" data-zoom data-alt="Electroharvest auf dem Smartphone"><img src="img/eh_m-390.webp" srcset="img/eh_m-390.webp 390w, img/eh_m.webp 765w" sizes="(max-width:900px) 28vw, 200px" width="765" height="1565" alt="Electroharvest auf dem Smartphone" loading=lazy decoding=async></a>
+      </div>
+      <div class="eh-text">
+        <h3>Electroharvest</h3>
+        <p class="kind">Eigener Onlinehandel mit gebrauchter Elektronik und Ersatzteilen.</p>
+        <p>Ich zerlege Geräte, verkaufe die Teile über eBay und betreibe dazu einen eigenen Katalog. Er bündelt über eine Million eBay-Angebote verschiedener Händler in 23 Kategorien, mit Suche nach Artikelnummer und Filtern nach Marke und Preis.</p>
+        <p>Dazu gehört der Alltag: Bestand, Produktbilder, Anfragen von Käufern, Versand und Retouren.</p>
+        <p class="links"><a href="https://electroharvest.de/" target="_blank" rel="noopener">electroharvest.de öffnen</a></p>
+      </div>
+    </article>
+    <div class="erp">
+      <h3>Aus der Arbeit mit Shop und Warenwirtschaft</h3>
+      <dl class="work">
+        <div><dt>Kategorien, die Käufer verstehen</dt><dd>Der Shop war nach Maschinenmarken gegliedert. Ich habe eine Struktur nach Teiletyp entworfen, mit der Marke als Filter: rund 45 Kategorien für über 9.000 Artikel. Ein Weiterleitungsplan sichert die alten Adressen.</dd></div>
+        <div><dt>Passt das Teil zur Maschine?</dt><dd>Der erste Ansatz zur Maschinenzuordnung hatte in der Stichprobe fast 30&nbsp;% Fehler. Ich habe die Regel neu formuliert. Danach lag die Genauigkeit bei über 97&nbsp;%, bei rund drei Vierteln des Katalogs.</dd></div>
+        <div><dt>Versandkosten aus echten Rechnungen</dt><dd>Statt Schätzwerten habe ich echte Frachtrechnungen ausgewertet und daraus Regeln nach Gewicht, Maß und Zielland für den Shop beschrieben.</dd></div>
+        <div><dt>Tagesgeschäft in JTL-Wawi</dt><dd>Artikel und Preislisten pflegen, Daten importieren, Angebote und Rechnungen bearbeiten, Versand vorbereiten.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec play" id="beispiele" aria-labelledby="h-play">
+  <div class="w">
+    <div class="intro">
+      <h2 id="h-play">Interaktive Beispiele</h2>
+      <p>Zwei kleine Demos zum Ausprobieren. Alle Artikel sind erfunden, und Ihre Eingaben bleiben im Browser.</p>
+    </div>
+
+    <div class="demo" id="suche">
+      <div class="d-left">
+        <h3>Eine Artikelnummer, viele Schreibweisen</h3>
+        <p>Kunden, Lieferanten und Preislisten schreiben dieselbe Nummer unterschiedlich. Die Suche findet den Artikel nur, wenn alle Schreibweisen zum selben Suchschlüssel führen.</p>
+        <label for="pn">Artikelnummer</label>
+        <input id="pn" type="text" value="0004 711.230" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <div class="chips" role="group" aria-label="Beispiele einsetzen">
+          <button type="button" data-pn="0004 711.230">0004 711.230</button><button type="button" data-pn="4711230">4711230</button><button type="button" data-pn="rb-208 114">rb-208 114</button><button type="button" data-pn="BX/55">BX/55</button>
+        </div>
+        <ol class="norm">
+          <li><span>Eingabe</span><output id="n0"></output></li>
+          <li><span>Ohne Trennzeichen</span><output id="n1"></output></li>
+          <li><span>Ohne führende Nullen</span><output id="n2"></output></li>
+          <li class="key"><span>Suchschlüssel</span><output id="n3"></output></li>
+        </ol>
+      </div>
+      <div class="d-right">
+        <div class="filters">
+          <label>Kategorie <select id="f-cat"><option value="">Alle</option></select></label>
+          <label>Maschine <select id="f-ma"><option value="">Alle</option></select></label>
+          <label class="chk"><input type="checkbox" id="f-st"> Nur lagernd</label>
+        </div>
+        <p id="count" aria-live="polite"></p>
+        <ul id="hits"></ul>
+        <div id="try"><p>Andere Nummern zum Testen</p><ul id="others"></ul></div>
+        <button type="button" class="reset" id="all">Ganzen Katalog zeigen</button>
+      </div>
+    </div>
+
+    <div class="demo" id="anfrage">
+      <div class="d-left">
+        <h3>Eine Kundenanfrage prüfen</h3>
+        <p>So arbeitet der RFQ-Prototyp im Kern, hier vereinfacht und ohne PDF. Ändern Sie die Zeilen und sehen Sie, was zugeordnet wird und was geprüft werden muss.</p>
+        <label for="rq">Positionen, eine pro Zeile</label>
+        <textarea id="rq" rows="7" spellcheck="false" autocapitalize="off">10 Stk 0004 711.230 Ölfilter
+RB-208 114 Lager 2 Stück
+2 St BX 55 Keilriemen
+3 m DX 900 100
+4 Stk QZ-77 001
+HY 120-45 Schlauch
+6 x 4711230</textarea>
+        <button type="button" class="reset" id="rq-reset">Beispiel wiederherstellen</button>
+      </div>
+      <div class="d-right">
+        <p id="rq-sum" aria-live="polite"></p>
+        <div class="tbl" tabindex="0" role="region" aria-label="Ergebnis der Prüfung"><table><thead><tr><th>Artikel</th><th class="n">Menge</th><th>Ergebnis</th></tr></thead><tbody id="rq-out"></tbody></table></div>
+        <button type="button" class="btn" id="rq-csv">Ergebnis für Excel laden (CSV)</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kompetenzen" aria-labelledby="h-komp">
+  <div class="w">
+    <h2 id="h-komp">Wobei ich helfen kann</h2>
+    <dl class="skills">
+      <div><dt>Eine Website oder ein Shop soll entstehen oder besser werden</dt><dd>Struktur, Gestaltung für Desktop und Smartphone, Umsetzung und Pflege von Inhalten.<span>WordPress, WooCommerce, HTML, CSS, JavaScript</span></dd></div>
+      <div><dt>Kunden finden Artikel nicht</dt><dd>Nummern vereinheitlichen, Dubletten finden, Kategorien und Filter aufbauen, Suchergebnisse an Stichproben messen.<span>Kataloge, OEM-Nummern, eBay-Schnittstellen</span></dd></div>
+      <div><dt>Daten passen nicht zusammen</dt><dd>ERP, Shop, Preislisten und interne Anwendungen verbinden, mit Regeln gegen fehlerhafte Importe.<span>JTL-Wawi, CSV, Excel, REST, SQL</span></dd></div>
+      <div><dt>Zu viel Arbeit läuft von Hand</dt><dd>Wiederkehrende Schritte automatisieren und unklare Fälle zur Prüfung vorlegen.<span>Python, FastAPI, n8n, Telegram-Bots</span></dd></div>
+      <div><dt>Ein Projekt braucht klare Anforderungen</dt><dd>Fachliche Wünsche in prüfbare Aufgaben übersetzen, Dienstleister begleiten, Ergebnisse testen und abnehmen.<span>Lastenheft, Testfälle, Abnahme</span></dd></div>
+      <div><dt>Ein System braucht laufende Betreuung</dt><dd>Fehler eingrenzen, Daten kontrollieren, Änderungen dokumentieren und kleinere Anpassungen erledigen.<span>Technische Betreuung, Qualitätssicherung</span></dd></div>
     </dl>
-  </section>
+  </div>
+</section>
 
-  <section class="block" aria-labelledby="cv-title">
-    <div class="block-head">
-      <span class="eyebrow">Werdegang</span>
-      <div>
-        <h2 id="cv-title">Vom eigenen Onlinehandel zur Datenintegration</h2>
-        <p>Drei Onlineshops selbst zu betreiben hat mir gezeigt, woran der Handel im Alltag scheitert: an Daten, die nicht zusammenpassen.</p>
-      </div>
-    </div>
-    <ol class="timeline">
-      <li><span class="when">aktuell</span><div class="what"><strong>Externer technischer Product Owner, ALNA GmbH, Bayern</strong><span>IT und E-Commerce für einen B2B-Händler von Landtechnik-Ersatzteilen.</span></div></li>
-      <li><span class="when">seit 10/2023</span><div class="what"><strong>Operativer Mitarbeiter im E-Scooter-Service</strong><span>Mobilitätsdienstleister, Augsburg und Regensburg. Fahrzeugservice und selbstständige Organisation der Einsätze im Nachtbetrieb.</span></div></li>
-      <li><span class="when">2019 – 2022</span><div class="what"><strong>Selbstständig im E-Commerce, Ukraine</strong><span>Herstellung und Verkauf von Angel-, Sport- und Freizeitartikeln; Betrieb von drei Onlineshops, Kundenbetreuung, Organisation der Abläufe.</span></div></li>
-      <li><span class="when">2016 – 2018</span><div class="what"><strong>Selbstständig in der Aquakultur, Ukraine</strong><span>Zucht, Verkauf und Kundenberatung; Betreuung von Aquarien und Teichen.</span></div></li>
-      <li><span class="when">2013 – 2015</span><div class="what"><strong>Leiter der Verkaufsabteilung, Chumak, Ukraine</strong><span>Vertriebskoordination und Betreuung von Verkaufsstellen.</span></div></li>
-      <li><span class="when">2008 – 2013</span><div class="what"><strong>Nationale Agraruniversität Winnyzja</strong><span>Hochschulabschluss in Ökologie und Umweltschutz.</span></div></li>
+<section class="sec cv" id="erfahrung" aria-labelledby="h-cv">
+  <div class="w">
+    <h2 id="h-cv">Berufserfahrung</h2>
+    <ol class="time">
+      <li><span>seit 04/2025</span><div><b>ALNA GmbH, Bayern</b><p>Ersatzteilhandel für Landtechnik: E-Commerce, Einkauf, Vertrieb und digitale Prozesse.</p></div></li>
+      <li><span>seit 2026</span><div><b>Eigene digitale Projekte</b><p>AlbertaBookies Data, Electroharvest und Werkzeuge für den eigenen Onlinehandel.</p></div></li>
+      <li><span>ab 10/2023</span><div><b>Mitarbeiter im E-Scooter-Service, Augsburg und Regensburg</b><p>Fahrzeugservice und selbstständige Organisation der Einsätze im Nachtbetrieb.</p></div></li>
+      <li><span>2019 bis 2022</span><div><b>Selbstständig im E-Commerce, Ukraine</b><p>Drei eigene Onlineshops für Angel-, Sport- und Freizeitartikel, von der Produktseite bis zum Versand.</p></div></li>
+      <li><span>2016 bis 2018</span><div><b>Selbstständig in der Aquakultur, Ukraine</b><p>Zucht, Verkauf und Beratung, Betreuung von Aquarien und Teichen.</p></div></li>
+      <li><span>2013 bis 2015</span><div><b>Leiter der Verkaufsabteilung, Chumak, Ukraine</b><p>Vertrieb koordinieren und Verkaufsstellen betreuen.</p></div></li>
+      <li><span>2008 bis 2013</span><div><b>Studium an der Nationalen Agraruniversität Winnyzja</b><p>Hochschulabschluss in Ökologie und Umweltschutz.</p></div></li>
     </ol>
-  </section>
+  </div>
+</section>
 
-  <section class="block" aria-labelledby="start-title">
-    <div class="start">
-      <div>
-        <span class="eyebrow">Zusammenarbeit</span>
-        <h2 id="start-title" style="margin-top:10px">So kann es beginnen</h2>
-        <p>Am besten mit einem einzelnen, klar umrissenen Ablauf: ein Datenimport mit Prüfregeln, ein wiederkehrender Report oder ein bestehender Prozess, der systematisch getestet und dokumentiert werden soll. Wir klären, welche Daten vorliegen, welches Ergebnis gebraucht wird und wie es geprüft wird. Danach lassen sich Aufwand und Preis abschätzen.</p>
-        <div class="contact">
-          <button class="btn primary" type="button" id="copy-mail-2" data-copy="aleksvakol@gmail.com">E-Mail kopieren <span class="mono">aleksvakol@gmail.com</span></button>
-          <a class="btn" href="https://www.linkedin.com/in/aleksandrvakoliuk" target="_blank" rel="noopener">LinkedIn</a>
-          <span class="copied" aria-live="polite"></span>
-        </div>
-      </div>
-      <ul>
-        <li><b>Arbeitsform</b>Vollständig remote, Abstimmung bevorzugt schriftlich</li>
-        <li><b>Verfügbarkeit</b>Rund 60 Stunden im Monat, auch einzelne Aufgaben</li>
-        <li><b>Übergabe</b>Dokumentation und Umgang mit Fehlerfällen gehören dazu</li>
-        <li><b>Sprachen</b>Ukrainisch und Russisch fließend · Deutsch B1 · Englisch Grundkenntnisse</li>
-      </ul>
+<section class="sec" id="zusammenarbeit" aria-labelledby="h-zus">
+  <div class="w">
+    <h2 id="h-zus">Zusammenarbeit</h2>
+    <div class="zus">
+      <ol class="how">
+        <li><b>Sie beschreiben die Aufgabe</b><p>Ein paar Sätze per E-Mail reichen. Beispieldaten oder ein Link helfen.</p></li>
+        <li><b>Ich fasse sie schriftlich zusammen</b><p>Ziel, Umfang und wie wir prüfen, ob das Ergebnis stimmt.</p></li>
+        <li><b>Wir beginnen mit einem kleinen Teil</b><p>Sie sehen früh etwas Greifbares und entscheiden, wie es weitergeht.</p></li>
+        <li><b>Ich übergebe mit Dokumentation</b><p>Auf Wunsch betreue ich das Ergebnis danach weiter.</p></li>
+      </ol>
+      <dl class="facts">
+        <div><dt>Arbeitsort</dt><dd>Vollständig remote aus Mering, Bayern</dd></div>
+        <div><dt>Abstimmung</dt><dd>Am liebsten schriftlich</dd></div>
+        <div><dt>Beginn</dt><dd>Sofort möglich</dd></div>
+        <div><dt>Umfang</dt><dd>Nach Absprache, auch einzelne Aufgaben</dd></div>
+        <div><dt>Deutsch</dt><dd>B2 (Selbsteinschätzung)</dd></div>
+        <div><dt>Englisch</dt><dd>Schriftliche Kommunikation</dd></div>
+        <div><dt>Ukrainisch, Russisch</dt><dd>Fließend</dd></div>
+      </dl>
     </div>
-    <footer>
-      <span>Aleksandr Vakoliuk · Mering, Bayern</span>
-      <span>Vertrauliche Kundendaten und interne Zugänge sind nicht Teil dieser Seite.</span>
-    </footer>
-  </section>
+  </div>
+</section>
 
-</div>
+<section class="kontakt" id="kontakt" aria-labelledby="h-kon">
+  <div class="w">
+    <h2 id="h-kon">Schreiben Sie mir, worum es geht.</h2>
+    <p class="mail"><a href="mailto:aleksvakol@gmail.com">aleksvakol@gmail.com</a></p>
+    <div class="cta">
+      <a class="btn main" href="mailto:aleksvakol@gmail.com">E-Mail schreiben</a>
+      <button class="btn" type="button" id="copy" data-copy="aleksvakol@gmail.com">Adresse kopieren</button>
+      <span id="copied" role="status"></span>
+    </div>
+    <p class="links"><a href="https://www.linkedin.com/in/aleksandrvakoliuk" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/aleksvakol" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</section>
+</main>
 
-<script>
-(function () {
-  var input = document.getElementById('pn');
-  var out = [0, 1, 2, 3, 4].map(function (i) { return document.getElementById('s' + i); });
-  function render() {
-    var raw = input.value;
-    var up = raw.toUpperCase();
-    var compact = up.replace(/[\s.\-\/_,]+/g, '');
-    var noZeros = compact.replace(/^0+(?=.)/, '');
-    out[0].textContent = raw || '–';
-    out[1].textContent = up || '–';
-    out[2].textContent = compact || '–';
-    out[3].textContent = noZeros === compact ? (compact ? 'keine vorhanden' : '–') : noZeros;
-    out[4].textContent = noZeros || '–';
-  }
-  input.addEventListener('input', render);
-  document.querySelectorAll('.chip').forEach(function (b) {
-    b.addEventListener('click', function () { input.value = b.textContent; render(); input.focus(); });
-  });
-  render();
+<footer><div class="w"><p>Aleksandr Vakoliuk, Mering, Bayern</p><p>Vertrauliche Daten von Arbeitgebern und Kunden sind nicht Teil dieser Seite.</p></div></footer>
 
-  document.querySelectorAll('[data-copy]').forEach(function (btn) {
-    var note = btn.parentNode.querySelector('.copied');
-    var timer;
-    function say(msg) { if (!note) return; note.textContent = msg; clearTimeout(timer); timer = setTimeout(function () { note.textContent = ''; }, 2500); }
-    btn.addEventListener('click', function () {
-      var text = btn.getAttribute('data-copy');
-      var done = function () { say('Kopiert: ' + text); };
-      var fallback = function () {
-        var span = btn.querySelector('.mono');
-        if (span) { var r = document.createRange(); r.selectNodeContents(span); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-        say('Markiert – bitte mit Strg+C kopieren');
-      };
-      try {
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
-        else fallback();
-      } catch (e) { fallback(); }
-    });
-  });
-})();
-</script>
+<dialog class="case" id="dlg-weissraum" aria-labelledby="t-weissraum">
+  <div class="case-bar"><p>Eigenständiges Designkonzept</p><button type="button" class="close">Schließen</button></div>
+  <div class="case-in">
+    <h2 id="t-weissraum">weissraum</h2><p class="branch">Gebäudereinigung</p>
+    <dl><div><dt>Aufgabe</dt><dd>Büros und Praxen fragen Reinigung meist telefonisch an. Die Website soll ohne Anruf zu einem ersten Richtwert führen.</dd></div><div><dt>Gestaltung</dt><dd>Viel Weißraum, eine klare Schrift und Türkis nur dort, wo etwas zu tun ist. Auf dem Smartphone steht eine Frage pro Bildschirm.</dd></div><div><dt>Weg der Nutzer</dt><dd>Leistung wählen, Fläche und Ort angeben, Richtwert sehen, Anfrage senden.</dd></div><div><dt>Status</dt><dd>Konzept, nicht im Kundenauftrag entstanden. Firma und Inhalte sind erfunden.</dd></div></dl>
+    <div class="shots"><figure class="wide"><a href="img/weissraum_d.webp" data-zoom data-alt="weissraum: Startseite auf dem Desktop"><img src="img/weissraum_d-960.webp" srcset="img/weissraum_d-960.webp 960w, img/weissraum_d.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="weissraum: Startseite auf dem Desktop" loading=lazy decoding=async></a><figcaption>Startseite auf dem Desktop</figcaption></figure><figure class="wide"><a href="img/weissraum_x.webp" data-zoom data-alt="weissraum: Angebotsanfrage mit laufendem Richtwert"><img src="img/weissraum_x-960.webp" srcset="img/weissraum_x-960.webp 960w, img/weissraum_x.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1885" alt="weissraum: Angebotsanfrage mit laufendem Richtwert" loading=lazy decoding=async></a><figcaption>Angebotsanfrage mit laufendem Richtwert</figcaption></figure><figure class="tall"><a href="img/weissraum_m.webp" data-zoom data-alt="weissraum: Startseite mobil"><img src="img/weissraum_m-390.webp" srcset="img/weissraum_m-390.webp 390w, img/weissraum_m.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="weissraum: Startseite mobil" loading=lazy decoding=async></a><figcaption>Startseite mobil</figcaption></figure><figure class="tall"><a href="img/weissraum_m2.webp" data-zoom data-alt="weissraum: Anfrage mobil"><img src="img/weissraum_m2-390.webp" srcset="img/weissraum_m2-390.webp 390w, img/weissraum_m2.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="weissraum: Anfrage mobil" loading=lazy decoding=async></a><figcaption>Anfrage mobil</figcaption></figure></div>
+  </div>
+</dialog>
+<dialog class="case" id="dlg-glut" aria-labelledby="t-glut">
+  <div class="case-bar"><p>Eigenständiges Designkonzept</p><button type="button" class="close">Schließen</button></div>
+  <div class="case-in">
+    <h2 id="t-glut">Atelier Glut</h2><p class="branch">Onlineshop für Keramik</p>
+    <dl><div><dt>Aufgabe</dt><dd>Handgemachte Einzelstücke lassen sich schlecht über Filter und Rabatte verkaufen. Material und Herstellung müssen sichtbar werden.</dd></div><div><dt>Gestaltung</dt><dd>Redaktioneller Aufbau mit großen Bildern und Serifenschrift. Glasur, Maße und Verfügbarkeit stehen direkt beim Produkt.</dd></div><div><dt>Weg der Nutzer</dt><dd>Kollektion ansehen, Stück und Glasur wählen, Herstellung nachlesen, bestellen.</dd></div><div><dt>Status</dt><dd>Konzept, nicht im Kundenauftrag entstanden. Firma und Inhalte sind erfunden.</dd></div></dl>
+    <div class="shots"><figure class="wide"><a href="img/glut_d.webp" data-zoom data-alt="Atelier Glut: Startseite auf dem Desktop"><img src="img/glut_d-960.webp" srcset="img/glut_d-960.webp 960w, img/glut_d.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="Atelier Glut: Startseite auf dem Desktop" loading=lazy decoding=async></a><figcaption>Startseite auf dem Desktop</figcaption></figure><figure class="wide"><a href="img/glut_x.webp" data-zoom data-alt="Atelier Glut: Produktseite mit Glasurauswahl"><img src="img/glut_x-960.webp" srcset="img/glut_x-960.webp 960w, img/glut_x.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1333" alt="Atelier Glut: Produktseite mit Glasurauswahl" loading=lazy decoding=async></a><figcaption>Produktseite mit Glasurauswahl</figcaption></figure><figure class="tall"><a href="img/glut_m.webp" data-zoom data-alt="Atelier Glut: Startseite mobil"><img src="img/glut_m-390.webp" srcset="img/glut_m-390.webp 390w, img/glut_m.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Atelier Glut: Startseite mobil" loading=lazy decoding=async></a><figcaption>Startseite mobil</figcaption></figure><figure class="tall"><a href="img/glut_m2.webp" data-zoom data-alt="Atelier Glut: Produktseite mobil"><img src="img/glut_m2-390.webp" srcset="img/glut_m2-390.webp 390w, img/glut_m2.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Atelier Glut: Produktseite mobil" loading=lazy decoding=async></a><figcaption>Produktseite mobil</figcaption></figure></div>
+  </div>
+</dialog>
+<dialog class="case" id="dlg-lektorat" aria-labelledby="t-lektorat">
+  <div class="case-bar"><p>Eigenständiges Designkonzept</p><button type="button" class="close">Schließen</button></div>
+  <div class="case-in">
+    <h2 id="t-lektorat">Textkontor Linde</h2><p class="branch">Lektorat und Übersetzung</p>
+    <dl><div><dt>Aufgabe</dt><dd>Ausgangspunkt war eine echte Anfrageseite, die 15 Angaben per E-Mail verlangt. Name und Marke sind im Konzept ersetzt.</dd></div><div><dt>Gestaltung</dt><dd>Die Angaben sind in Pflicht, optional und bedingt getrennt. Felder erscheinen nur, wenn sie gebraucht werden.</dd></div><div><dt>Weg der Nutzer</dt><dd>Leistung wählen, Text beschreiben, Termin nennen, fertige E-Mail prüfen und absenden.</dd></div><div><dt>Status</dt><dd>Konzept, nicht im Kundenauftrag entstanden. Firma und Inhalte sind erfunden.</dd></div></dl>
+    <div class="shots"><figure class="wide"><a href="img/lektorat_d.webp" data-zoom data-alt="Textkontor Linde: Startseite auf dem Desktop"><img src="img/lektorat_d-960.webp" srcset="img/lektorat_d-960.webp 960w, img/lektorat_d.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="Textkontor Linde: Startseite auf dem Desktop" loading=lazy decoding=async></a><figcaption>Startseite auf dem Desktop</figcaption></figure><figure class="wide"><a href="img/lektorat_x.webp" data-zoom data-alt="Textkontor Linde: Anfrage, Schritt 2 von 4"><img src="img/lektorat_x-960.webp" srcset="img/lektorat_x-960.webp 960w, img/lektorat_x.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1467" alt="Textkontor Linde: Anfrage, Schritt 2 von 4" loading=lazy decoding=async></a><figcaption>Anfrage, Schritt 2 von 4</figcaption></figure><figure class="tall"><a href="img/lektorat_m.webp" data-zoom data-alt="Textkontor Linde: Startseite mobil"><img src="img/lektorat_m-390.webp" srcset="img/lektorat_m-390.webp 390w, img/lektorat_m.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Textkontor Linde: Startseite mobil" loading=lazy decoding=async></a><figcaption>Startseite mobil</figcaption></figure><figure class="tall"><a href="img/lektorat_m2.webp" data-zoom data-alt="Textkontor Linde: Zusammenfassung mobil"><img src="img/lektorat_m2-390.webp" srcset="img/lektorat_m2-390.webp 390w, img/lektorat_m2.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Textkontor Linde: Zusammenfassung mobil" loading=lazy decoding=async></a><figcaption>Zusammenfassung mobil</figcaption></figure></div>
+  </div>
+</dialog>
+<dialog class="case" id="dlg-furche" aria-labelledby="t-furche">
+  <div class="case-bar"><p>Eigenständiges Designkonzept</p><button type="button" class="close">Schließen</button></div>
+  <div class="case-in">
+    <h2 id="t-furche">Furche</h2><p class="branch">Ersatzteile für Landtechnik</p>
+    <dl><div><dt>Aufgabe</dt><dd>Werkstätten und Landwirte suchen Teile über Nummern, nicht über Kategorien. Oft kennen sie nur die Nummer des Herstellers.</dd></div><div><dt>Gestaltung</dt><dd>Die Nummernsuche steht im Mittelpunkt. Jeder Treffer zeigt Vergleichsnummern, Bestand und passende Maschinen.</dd></div><div><dt>Weg der Nutzer</dt><dd>Nummer eingeben, Treffer prüfen, in den Angebotskorb legen, Angebot anfordern.</dd></div><div><dt>Status</dt><dd>Konzept, nicht im Kundenauftrag entstanden. Firma und Inhalte sind erfunden.</dd></div></dl>
+    <div class="shots"><figure class="wide"><a href="img/furche_d.webp" data-zoom data-alt="Furche: Startseite auf dem Desktop"><img src="img/furche_d-960.webp" srcset="img/furche_d-960.webp 960w, img/furche_d.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="Furche: Startseite auf dem Desktop" loading=lazy decoding=async></a><figcaption>Startseite auf dem Desktop</figcaption></figure><figure class="wide"><a href="img/furche_x.webp" data-zoom data-alt="Furche: Suche nach OEM-Nummer mit Filtern"><img src="img/furche_x-960.webp" srcset="img/furche_x-960.webp 960w, img/furche_x.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1467" alt="Furche: Suche nach OEM-Nummer mit Filtern" loading=lazy decoding=async></a><figcaption>Suche nach OEM-Nummer mit Filtern</figcaption></figure><figure class="tall"><a href="img/furche_m.webp" data-zoom data-alt="Furche: Startseite mobil"><img src="img/furche_m-390.webp" srcset="img/furche_m-390.webp 390w, img/furche_m.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Furche: Startseite mobil" loading=lazy decoding=async></a><figcaption>Startseite mobil</figcaption></figure></div>
+  </div>
+</dialog>
+<dialog class="case" id="dlg-nordweg" aria-labelledby="t-nordweg">
+  <div class="case-bar"><p>Eigenständiges Designkonzept</p><button type="button" class="close">Schließen</button></div>
+  <div class="case-in">
+    <h2 id="t-nordweg">Nordweg</h2><p class="branch">Webagentur</p>
+    <dl><div><dt>Aufgabe</dt><dd>Wer eine Website braucht, soll sein Vorhaben beschreiben können, ohne Fachbegriffe zu kennen.</dd></div><div><dt>Gestaltung</dt><dd>Der Einstieg fragt nach dem Anlass statt nach Technik. Fehlende Angaben werden genau benannt, Eingaben bleiben erhalten.</dd></div><div><dt>Weg der Nutzer</dt><dd>Vorhaben wählen, Ziel beschreiben, Kontaktdaten angeben, Zusammenfassung prüfen.</dd></div><div><dt>Status</dt><dd>Konzept, nicht im Kundenauftrag entstanden. Firma und Inhalte sind erfunden.</dd></div></dl>
+    <div class="shots"><figure class="wide"><a href="img/nordweg_d.webp" data-zoom data-alt="Nordweg: Startseite auf dem Desktop"><img src="img/nordweg_d-960.webp" srcset="img/nordweg_d-960.webp 960w, img/nordweg_d.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="Nordweg: Startseite auf dem Desktop" loading=lazy decoding=async></a><figcaption>Startseite auf dem Desktop</figcaption></figure><figure class="wide"><a href="img/nordweg_x.webp" data-zoom data-alt="Nordweg: Anfrage mit Fehlerhinweisen"><img src="img/nordweg_x-960.webp" srcset="img/nordweg_x-960.webp 960w, img/nordweg_x.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="2032" alt="Nordweg: Anfrage mit Fehlerhinweisen" loading=lazy decoding=async></a><figcaption>Anfrage mit Fehlerhinweisen</figcaption></figure><figure class="tall"><a href="img/nordweg_m.webp" data-zoom data-alt="Nordweg: Startseite mobil"><img src="img/nordweg_m-390.webp" srcset="img/nordweg_m-390.webp 390w, img/nordweg_m.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Nordweg: Startseite mobil" loading=lazy decoding=async></a><figcaption>Startseite mobil</figcaption></figure><figure class="tall"><a href="img/nordweg_m2.webp" data-zoom data-alt="Nordweg: Anfrage mobil"><img src="img/nordweg_m2-390.webp" srcset="img/nordweg_m2-390.webp 390w, img/nordweg_m2.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Nordweg: Anfrage mobil" loading=lazy decoding=async></a><figcaption>Anfrage mobil</figcaption></figure></div>
+  </div>
+</dialog>
+<dialog class="case" id="dlg-wohnkompass" aria-labelledby="t-wohnkompass">
+  <div class="case-bar"><p>Eigenständiges Designkonzept</p><button type="button" class="close">Schließen</button></div>
+  <div class="case-in">
+    <h2 id="t-wohnkompass">Wohnkompass</h2><p class="branch">Immobilien und Finanzen</p>
+    <dl><div><dt>Aufgabe</dt><dd>Lange Ratgeber und nützliche Rechner stehen auf Immobilienseiten oft getrennt nebeneinander.</dd></div><div><dt>Gestaltung</dt><dd>Der Einstieg führt über Themen. Im Artikel hilft ein festes Inhaltsverzeichnis, der Rechner steht an der passenden Stelle im Text.</dd></div><div><dt>Weg der Nutzer</dt><dd>Thema wählen, Abschnitt finden, Rechner öffnen.</dd></div><div><dt>Status</dt><dd>Konzept, nicht im Kundenauftrag entstanden. Firma und Inhalte sind erfunden.</dd></div></dl>
+    <div class="shots"><figure class="wide"><a href="img/wohnkompass_d.webp" data-zoom data-alt="Wohnkompass: Startseite auf dem Desktop"><img src="img/wohnkompass_d-960.webp" srcset="img/wohnkompass_d-960.webp 960w, img/wohnkompass_d.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="Wohnkompass: Startseite auf dem Desktop" loading=lazy decoding=async></a><figcaption>Startseite auf dem Desktop</figcaption></figure><figure class="wide"><a href="img/wohnkompass_x.webp" data-zoom data-alt="Wohnkompass: Ratgeber mit Inhaltsverzeichnis und Rechner"><img src="img/wohnkompass_x-960.webp" srcset="img/wohnkompass_x-960.webp 960w, img/wohnkompass_x.webp 1920w" sizes="(max-width:760px) 92vw, 1000px" width="1920" height="1200" alt="Wohnkompass: Ratgeber mit Inhaltsverzeichnis und Rechner" loading=lazy decoding=async></a><figcaption>Ratgeber mit Inhaltsverzeichnis und Rechner</figcaption></figure><figure class="tall"><a href="img/wohnkompass_m.webp" data-zoom data-alt="Wohnkompass: Startseite mobil"><img src="img/wohnkompass_m-390.webp" srcset="img/wohnkompass_m-390.webp 390w, img/wohnkompass_m.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Wohnkompass: Startseite mobil" loading=lazy decoding=async></a><figcaption>Startseite mobil</figcaption></figure><figure class="tall"><a href="img/wohnkompass_m2.webp" data-zoom data-alt="Wohnkompass: Übergang zum Rechner mobil"><img src="img/wohnkompass_m2-390.webp" srcset="img/wohnkompass_m2-390.webp 390w, img/wohnkompass_m2.webp 780w" sizes="(max-width:760px) 60vw, 340px" width="780" height="1688" alt="Wohnkompass: Übergang zum Rechner mobil" loading=lazy decoding=async></a><figcaption>Übergang zum Rechner mobil</figcaption></figure></div>
+  </div>
+</dialog>
+<dialog class="zoom" id="zoom" aria-label="Vergrößerte Ansicht"><button type="button" class="close">Schließen</button><div class="zoom-in"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></div></dialog>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
